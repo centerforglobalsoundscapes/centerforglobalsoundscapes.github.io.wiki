@@ -4,7 +4,7 @@
 
 > What is account / organizations does CGS have?
 
-The `centerforglobalsoundscapes` <sup>[1](#myfootnote1)</sup>   Github  *user account* and the `@CGS-Purdue`[2](#myfootnote2)</sup>  Github organization were setup several years ago during one of the very busy project cycles the build up was a project that I started hoping that it would be be easy to add to the team workflow.  Back then private repositories were for paid accounts only and most of the project management tools were non-existent. 
+The `centerforglobalsoundscapes` <sup>[1](#myfootnote1)</sup>   Github *user account* and the `@CGS-Purdue` <sup>[2](#myfootnote2)</sup>  Github organization were setup several years ago during one of the very busy project cycles the build up was a project that I started hoping that it would be be easy to add to the team workflow.  Back then private repositories were for paid accounts only and most of the project management tools were non-existent. 
 
 Since the platform's sale to Microsoft the availability of tools and services has grown at a rapid pace.  I've gone back to the existing accounts and set things up initially to be able to take advantage these new features and in a way that will closely follow a professional industry software development workflow. 
 
@@ -31,7 +31,9 @@ You should also **never share passwords or logins** between users to access the 
 
 In addition to the project housing and version control service there are hundreds of other integrations and applications for project planning/management, security, marketing, design, and community creation. 
 
-Explore [Github Marketplace](https://github.com/marketplace) and [Github Features]https://github.com/pricing#feature-comparison) overview page to learn more about tools available.
+Explore [Github Marketplace](https://github.com/marketplace) and [Github Features](https://github.com/pricing#feature-comparison) overview page to learn more about tools available.
+
+#### Github Pages
 
 Github Pages is a feature that's free and available for all `user`, `project`, and `organization`.  
 
