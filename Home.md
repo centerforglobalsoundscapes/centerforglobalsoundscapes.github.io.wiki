@@ -13,7 +13,7 @@ Some of the workflow used here may also translate well to the type of work done 
 <sub>2. Github Org <a name="myfootnote2"></a> [@CGS-Purdue](https://github.com/CGS-Purdue)<sub>
 
 
-## Repositories
+## Project Setup
 
 > How are the CGS projects setup for others to use?
 
