@@ -8,9 +8,9 @@ Since the platform's sale to Microsoft the availability of tools and services ha
 
 Some of the features will end up being more useful than others, but I do think many of the lot of the general ideas would translate well to the type of work done at CGS and in Academic settings. 
 
-<sub>1. Github User: <a name="myfootnote1"></a> [https://github.com/centerforglobalsoundscapes-](https://github.com/centerforglobalsoundscapes)<sub>
+<sub>1. Github User: <a name="myfootnote1"></a> [@centerforglobalsoundscapes](https://github.com/centerforglobalsoundscapes)<sub>
 
-<sub>2. Github Org <a name="myfootnote2"></a> [https://github.com/CGS-Purdue](https://github.com/CGS-Purdue)<sub>
+<sub>2. Github Org <a name="myfootnote2"></a> [@CGS-Purdue](https://github.com/CGS-Purdue)<sub>
 
 
 # Repositories
