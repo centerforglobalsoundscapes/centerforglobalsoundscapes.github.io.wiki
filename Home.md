@@ -2,9 +2,10 @@
 
 > What is account / organizations does CGS have?
 
-The `centerforglobalsoundscapes` <sup>[1](#myfootnote1)</sup>   Github *user account* and the `@CGS-Purdue` <sup>[2](#myfootnote2)</sup>  Github organization were setup several years ago during one of the very busy project cycles the build up was a project that I started hoping that it would be be easy to add to the team workflow.  Back then private repositories were for paid accounts only and most of the project management tools were non-existent. 
+The `centerforglobalsoundscapes` <sup>[1](#myfootnote1)</sup> Github *user account* and the `@CGS-Purdue` <sup>[2](#myfootnote2)</sup>  Github organization were setup in 2015 during build up to the Annual Earth Day event.
+cycles.  Back then private repositories were for paid accounts only and most of the project management tools were non-existent. 
 
-Since the platform's sale to Microsoft the availability of tools and services has grown at a rapid pace.  I've gone back to the existing accounts and set things up initially to be able to take advantage these new features and in a way that will closely follow a professional industry software development workflow. 
+Recently availability of tools and services has grown at a rapid pace and there are some very useful tools that let small teams operate the same way as a professional software development industry team.
 
 Some of the workflow used here may also translate well to the type of work done at CGS in the Academic settings. 
 
@@ -36,6 +37,8 @@ Explore [Github Marketplace](https://github.com/marketplace) and [Github Feature
 Github Pages is a feature that's free and available for all `user`, `project`, and `organization`.  
 
 Github provides a `.github.io` domain subdomain, and hosting for any static html based files stored in a repository.  These pages are typically used for documentation or they can be used to host demos, run dashboards for monitoring / reporting, or connect 3rd party services to your codebase. 
+
+The `username.github.io` project repo is necessary to claim your accounts custom subdomain. The page defaults to a simple business card like template but can be changed to anything that will run in a browser and served with html/javascript files.
 
 
 #### CGS Project Links and Resources
