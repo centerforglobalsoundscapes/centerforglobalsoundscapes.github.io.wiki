@@ -38,10 +38,6 @@ Github Pages is a feature that's free and available for all `user`, `project`, a
 Github provides a `.github.io` domain subdomain, and hosting for any static html based files stored in a repository.  These pages are typically used for documentation or they can be used to host demos, run dashboards for monitoring / reporting, or connect 3rd party services to your codebase. 
 
 
-## If parts of the project are visible to public how is the application code protected?  
-
-
-
 #### CGS Project Links and Resources
 
 - [CGS Github Page @centerforglobalsoundscapes.github.io](https://centerforglobalsoundscapes.github.io)
@@ -56,3 +52,11 @@ Github provides a `.github.io` domain subdomain, and hosting for any static html
 
  - [CGS Github Wiki](https://github.com/centerforglobalsoundscapes/centerforglobalsoundscapes.github.io/wiki/Home)
 
+
+### FAQ
+
+#### If parts of the project are visible to public how is the application code protected?  
+
+See the figure posted wiki page 'Project-Submodules-and-Hosted-Pages'
+
+- [[Project Submodules and Pages |Project-Submodules-and-Hosted-Pages]]
