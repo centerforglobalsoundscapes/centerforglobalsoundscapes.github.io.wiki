@@ -30,18 +30,17 @@ Explore the marketplace [https://github.com/marketplace](https://github.com/mark
 One of the other very useful features that I went ahead and setup is the Github Pages feature thats free and available for all `user`, `project`, and `organization`.  Github provides a `.github.io` domain subdomain, and hosting for any static html based files stored in a repository.  These pages are typically used for documentation (taking advantage of several documentation generators available) or they can run demos for testing, run dashboards for monitoring / reporting, or connect 3rd party services to your codebase. 
 
 
+#### CGS Project Links and Resources
 
-#### CGS Project Repos / Hosted Pages 
+- [CGS Github Page @centerforglobalsoundscapes.github.io](https://centerforglobalsoundscapes.github.io)
+ 
+ - [CGS Github Page Repo](https://github.com/centerforglobalsoundscapes/centerforglobalsoundscapes.github.io)
 
-There's currently 3 main repositories and 2 active pages enabled.
+ - [RtE 3 Storybook](https://centerforglobalsoundscapes.github.io/rte3-storybook/)
 
+ - [RtE 3 Storybook Project Repo](https://github.com/centerforglobalsoundscapes/rte3-storybook)
 
- - [centerforglobalsoundscapes/rte3-storybook](https://github.com/centerforglobalsoundscapes/rte3-storybook)
+ - [RtE 3 React Project Repo](centerforglobalsoundscapes/record-the-earth-react-native)
 
- - [centerforglobalsoundscapes/rte3-storybook](https://github.com/centerforglobalsoundscapes/rte3-storybook)
-
- - [centerforglobalsoundscapes/record-the-earth-react-native](centerforglobalsoundscapes/centerforglobalsoundscapes.github.io)
-
-- [centerforglobalsoundscapes/record-the-earth-react-native
-
+ - [CGS Github Wiki](https://github.com/centerforglobalsoundscapes/centerforglobalsoundscapes.github.io/wiki/Home)
 
