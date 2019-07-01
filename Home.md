@@ -1,5 +1,3 @@
-# About
-
 ## Github Info 
 
 > What is account / organizations does CGS have?
@@ -15,17 +13,17 @@ Some of the workflow used here may also translate well to the type of work done 
 <sub>2. Github Org <a name="myfootnote2"></a> [@CGS-Purdue](https://github.com/CGS-Purdue)<sub>
 
 
-# Repositories
+## Repositories
 
-> How is the CGS account setup for others to use?
+> How are the CGS projects setup for others to use?
 
 Github allows **unlimited**  `public` and `private` repositories for the free user accounts and **unlimited** collaborators for `public` repositories and up to _3_ collaborators for `private` repos.    
 
-Record the Earth projects are setup up with the CGS user as the primary owner and personal developer accounts added as a collaborator.  This makes sure CGS can always get admin access to the the CGS resources on Github. The CGS account should be seen as a super-admin for the center, and members that want to contribute code, issues, or discussion, do so through their own personal Github accounts.   This helps make the best use the platform and is more secure. It also helps people see who is doing what for project tracking.   
+The Record the Earth projects are setup up with the CGS user as the primary owner and personal developer accounts added as a collaborator.  This makes sure CGS can always get admin access to the the CGS resources on Github. The CGS account should be seen as a super-admin for the center, and members that want to contribute code, issues, or discussion, do so through their own personal Github accounts.   This helps make the best use the platform and is more secure. It also helps people see who is doing what for project tracking.   
 
 You should also **never share passwords or logins** between users to access the project resources.
 
-## Integrations 
+## Project Tools 
  
 > What features are being used?
 
